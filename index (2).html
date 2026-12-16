@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Perfil comportamental · Grupo Dupont</title>
+<meta name="robots" content="noindex,nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE: claro, profissional e acolhedor; o candidato precisa se sentir à vontade.
+   IDEA: uma ficha de avaliação impressa, preenchida bloco a bloco.
+   PICTURE: o próprio cartão de resposta, grande; no resultado, as quatro barras de fator.
+   COLOUR and TYPE: fundo azul Grupo Dupont #012F7A, texto branco, cartões brancos, quatro cores DISC como acento; Figtree.
+   LAYOUT: uma coluna calma de até 760px; resultado em seções com títulos afirmativos. */
+:root{color-scheme:light;--bg:#012f7a;--ink:#fff;--mut:#c9d6ee;--line:rgba(255,255,255,.3);--card:rgba(255,255,255,.12);--pri:#fff;--pri2:#e3eaf7;--on:#012f7a;--d:#e0453a;--i:#f2a516;--s:#1f9d6b;--c:#2f6fd6}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:760px;margin:0 auto;padding:clamp(20px,4vw,48px) max(5vw,16px)}
+h1,h2,h3{line-height:1.1;text-wrap:balance;margin:0}
+h1{font-size:clamp(30px,5vw,44px);font-weight:800}h2{font-size:24px;font-weight:800}h3{font-size:17px;font-weight:700}
+button,input,select{font:inherit;font-size:16px;color:inherit}
+h1{color:var(--pri)}
+.btn:hover{background:var(--pri2)}.btn.ghost:hover{background:var(--card)}
+.btn{min-height:48px;padding:0 22px;border-radius:10px;border:0;background:var(--pri);color:var(--on);font-weight:600;cursor:pointer}
+.btn.ghost{background:transparent;color:var(--pri);border:1.5px solid var(--line)}
+.btn:focus-visible,.opt:focus-visible,input:focus-visible,.tab:focus-visible{outline:3px solid var(--i);outline-offset:2px}
+.mut{color:var(--mut)}[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{border-bottom:2px solid var(--line)}
+.logo{height:52px;width:auto;display:block}
+.tag{font-weight:600;color:var(--pri);font-size:15px}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding-block:14px}
+.brand{font-weight:800;font-size:18px;display:flex;gap:10px;align-items:center}
+.dots{display:inline-flex;gap:3px}.dots i{width:10px;height:10px;border-radius:50%;display:block}
+.tabs{display:flex;gap:4px}
+.tab{min-height:44px;padding:0 14px;border-radius:8px;border:0;background:transparent;cursor:pointer;font-weight:600;color:var(--mut)}
+.tab[aria-selected=true]{background:var(--card);color:var(--ink)}
+</style>
+<header><div class="wrap">
+  <img class="logo" alt="Grupo Dupont" src="data:image/png;base64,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">
+  <span class="tag">Avaliação de perfil comportamental</span>
+</div></header>
+
+<style>
+.intro p{font-size:17px;max-width:60ch}
+.facts{display:flex;flex-wrap:wrap;gap:8px 22px;margin:18px 0 26px;padding:0;list-style:none;color:var(--mut);font-size:15px}
+.facts b{color:var(--ink)}
+form{border-top:4px solid var(--pri);display:grid;gap:16px;background:var(--card);border-radius:16px;padding:clamp(18px,3vw,28px)}
+label{display:grid;gap:6px;font-weight:600;font-size:15px}
+input,select{min-height:48px;padding:0 14px;border-radius:10px;border:0;background:#fff;color:#0f1e36;font-weight:400;width:100%}
+select{appearance:none;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='9'%3E%3Cpath d='M1 1l6 6 6-6' stroke='%23012f7a' stroke-width='2' fill='none'/%3E%3C/svg%3E") no-repeat right 16px center;padding-right:44px;cursor:pointer}
+select:focus-visible{outline:3px solid var(--i);outline-offset:2px}
+.ck{display:flex;gap:10px;align-items:flex-start;font-weight:400;font-size:14px;line-height:1.4;cursor:pointer}.ck input{flex:none;width:20px;height:20px;min-height:0;margin-top:1px;accent-color:#2f6fd6}
+.err{color:#ffb4ad;font-size:14px;margin:0}
+</style>
+<main id="vStart" class="wrap intro">
+  <h1>Como você costuma agir no trabalho?</h1>
+  <p class="mut">Este questionário mostra seu estilo comportamental: como você decide, se comunica, colabora e organiza suas tarefas. Não existem respostas certas ou erradas, e nenhum perfil é melhor que outro.</p>
+  <ul class="facts"><li><b>2 etapas</b> de adjetivos</li><li>cerca de <b>5 minutos</b></li><li>análise completa no final</li></ul>
+  <form id="fStart" novalidate>
+    <label>Nome completo<input id="iNome" autocomplete="name" required></label>
+    <label>E-mail<input id="iEmail" type="email" autocomplete="email" required></label>
+    <label>Vaga para a qual está participando<select id="iVaga" required><option value="">Selecione a vaga</option><option>Administrativo</option><option>Comercial</option><option>Merchandising</option><option>Operacional</option><option>Logística</option></select></label>
+    <label class="ck"><input type="checkbox" id="iOk"><span>Autorizo o Grupo Dupont a usar meu nome, e-mail e respostas deste questionário exclusivamente para este processo seletivo.</span></label>
+    <p class="err" id="eStart" hidden>Preencha nome, e-mail válido, selecione a vaga e marque a autorização para começar.</p>
+    <p class="mut" style="margin:0;font-size:14px">Você vai ver uma lista de adjetivos em duas etapas. Na <b>etapa 1</b>, marque os que descrevem <b>como você é</b>. Na <b>etapa 2</b>, marque os que descrevem <b>como as outras pessoas veem você</b>. Em cada etapa, marque de 7 a 20 adjetivos.</p>
+    <div><button class="btn" type="submit">Começar o teste</button></div>
+  </form>
+</main>
+
+<style>
+.part{display:inline-block;padding:4px 12px;border-radius:20px;background:#fff;color:#012f7a;font-weight:700;font-size:14px;margin-bottom:12px}
+.part.p2{background:#2f6fd6;color:#fff}
+.ask{font-size:clamp(20px,2.6vw,24px);line-height:1.35;margin:0 0 18px;font-weight:600}
+.ask mark{background:#fff;color:#012f7a;padding:1px 8px;border-radius:6px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.ask small{display:block;font-size:15px;font-weight:400;color:var(--mut);margin-top:4px}
+.rules{background:#e3eefc;color:#0f1e36;border-radius:12px;padding:14px 18px;margin:0 0 22px;font-size:15px}
+.rules b.t{display:flex;align-items:center;gap:8px;font-size:16px;margin-bottom:4px}
+.rules b.t i{width:20px;height:20px;border-radius:50%;background:#2f6fd6;color:#fff;font-style:normal;font-size:13px;display:grid;place-items:center}
+.rules ol{margin:0;padding-left:20px}.rules li{margin:2px 0}
+.adjs{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.adj{min-height:44px;border-radius:9px;border:2px solid transparent;background:#fff;color:#0f1e36;font-size:15px;font-weight:500;text-align:left;padding:0 14px;cursor:pointer;box-shadow:0 2px 6px rgba(0,0,0,.15);transition:background .12s,border-color .12s}
+.adj:hover{border-color:#2f6fd6}
+.adj.sel{background:#2f6fd6;color:#fff;border-color:#fff;font-weight:700}
+.adj:focus-visible{outline:3px solid var(--i);outline-offset:2px}
+.foot{position:sticky;bottom:0;margin:24px calc(-1*max(5vw,16px)) 0;padding:14px max(5vw,16px);background:rgba(1,47,122,.94);backdrop-filter:blur(6px);border-top:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.cnt{font-size:15px;color:var(--mut)}.cnt b{color:#fff}.cnt.warn{color:#ffd27a}
+.nav{display:flex;gap:10px}.btn:disabled{opacity:.45;cursor:not-allowed}
+@media(max-width:600px){.adjs{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.adj{font-size:15px;padding:0 10px}}
+</style>
+<main id="vQuiz" class="wrap" style="max-width:1120px" hidden>
+  <span class="part" id="qPart"></span>
+  <p class="ask" id="qAsk"></p>
+  <div class="rules"><b class="t"><i>i</i>Regras</b><ol>
+    <li>Este mapeamento é individual: responda sozinho, sem pedir ajuda a outras pessoas.</li>
+    <li>Escolha um momento tranquilo, sem interrupções, e não comente as respostas com quem estiver por perto.</li>
+    <li><b>Marque no mínimo 7 adjetivos.</b></li>
+    <li><b>Marque no máximo 20 adjetivos.</b></li></ol></div>
+  <div class="adjs" id="qOpts" role="group" aria-label="Adjetivos"></div>
+  <div class="foot"><span class="cnt" id="qHint" aria-live="polite"></span>
+    <div class="nav"><button class="btn ghost" id="bBack">Voltar</button><button class="btn" id="bNext">Próximo passo</button></div></div>
+</main>
+
+<style>
+.hero{border-radius:18px;padding:clamp(20px,4vw,32px);color:#0f1e36;box-shadow:0 8px 24px rgba(0,0,0,.18);margin:18px 0 26px}
+.hero small{font-size:15px;color:#56627a}.hero h1{margin:4px 0 10px;color:#012f7a}.hero p{margin:0;font-size:17px;max-width:58ch}
+.bars{display:grid;gap:12px;margin:0 0 30px}
+.bar{display:grid;grid-template-columns:8.5em minmax(0,1fr) 5.5em;gap:12px;align-items:center;font-weight:600}
+.bar .t{height:14px;border-radius:8px;background:var(--card);overflow:hidden}.bar .t i{display:block;height:100%;border-radius:8px}
+.bar .t2{display:grid;gap:4px}.bar .t2 .t{height:10px}.bar .t2 .t+.t i{opacity:.7}
+.leg{display:flex;gap:6px 18px;flex-wrap:wrap;font-size:14px;color:var(--mut);margin:0 0 12px}.leg i{display:inline-block;width:22px;height:10px;border-radius:5px;background:var(--pri);margin-right:6px;vertical-align:middle}
+.gauge{height:12px;border-radius:8px;background:var(--card);overflow:hidden;margin:10px 0}.gauge i{display:block;height:100%;background:var(--pri)}
+.bar .bd{display:block;font-size:12.5px;font-weight:600;color:var(--mut)}
+.bar span:last-child{text-align:right;font-variant-numeric:tabular-nums}
+.sec{border-top:1px solid var(--line);padding:22px 0}
+.sec h3{margin-bottom:8px}.sec p{margin:0}.sec ul{margin:6px 0 0;padding-left:20px}.sec li{margin:3px 0}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 28px}
+@media(max-width:600px){.two{grid-template-columns:minmax(0,1fr)}.bar{grid-template-columns:6.2em minmax(0,1fr) 4.6em;gap:8px}}
+.comps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 28px;margin-top:12px}
+.cp{display:grid;grid-template-columns:minmax(0,1fr) 90px 6.5em;gap:10px;align-items:center;font-size:15px}
+.cp .t{height:10px;border-radius:6px;background:var(--card);overflow:hidden}.cp .t i{display:block;height:100%;border-radius:6px}
+.cp b{font-size:13px;color:var(--mut);text-align:right;white-space:nowrap}
+@media(max-width:600px){.comps{grid-template-columns:minmax(0,1fr)}}
+@media print{*{-webkit-print-color-adjust:exact;print-color-adjust:exact}@page{margin:10mm}
+ header .tabs,.acts,#rSave,#bBackList,#pList{display:none!important}.sec{break-inside:avoid}
+ .wrap{padding:8px 4px!important;max-width:none!important}}
+.note{background:var(--card);border-radius:12px;padding:14px 16px;font-size:14px;color:var(--mut);margin-top:10px}
+.acts{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+</style>
+<main id="vResult" class="wrap" hidden>
+  <p class="mut" id="rSave" style="margin:0"></p>
+  <div id="rBody"></div>
+  <div class="acts"><button class="btn ghost" id="bPrint" hidden>Imprimir / salvar PDF</button><button class="btn ghost" id="bCopy">Copiar resultado</button><button class="btn ghost" id="bNew">Novo teste</button></div>
+</main>
+
+<style>
+.list{display:grid;gap:10px;margin-top:18px}
+.row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 14px;align-items:center;border:1.5px solid var(--line);border-radius:12px;padding:14px 16px;background:var(--bg);cursor:pointer;text-align:left;width:100%}
+.row:hover{border-color:var(--pri)}.row b{font-size:17px}.row .mut{font-size:14px}
+.chip{display:inline-block;padding:3px 10px;border-radius:20px;color:#fff;font-size:13px;font-weight:700;white-space:nowrap}
+.mini{display:flex;height:8px;border-radius:6px;overflow:hidden;grid-column:1/-1}
+.filter{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}.filter input{flex:1 1 220px}
+</style>
+<main id="vPanel" class="wrap" hidden>
+  <div id="pList">
+    <h1>Candidatos avaliados</h1>
+    <p class="mut">Todos os resultados também ficam na sua planilha do Google. Clique em um candidato para ver a análise completa.</p>
+    <div class="filter"><input id="pSearch" placeholder="Buscar por nome ou vaga" aria-label="Buscar"><button class="btn ghost" id="bReload">Atualizar</button></div>
+    <p class="mut" id="pMsg"></p>
+    <div class="list" id="pRows"></div>
+  </div>
+  <div id="pDetail" hidden>
+    <div class="acts" style="margin:0 0 6px"><button class="btn ghost" id="bBackList2">Voltar à lista</button><button class="btn ghost" id="bPrint2">Imprimir / salvar PDF</button></div><button class="btn ghost" id="bBackList" hidden>Voltar à lista</button>
+    <div id="pBody"></div>
+  </div>
+</main>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const K=['D','I','S','C'];
+const F={
+D:{nome:'Realizador',cor:'var(--d)',hex:'#e0453a',base:'Dominância',
+ resumo:'Movido por desafios e resultados. Decide rápido, assume o controle das situações e gosta de autonomia para agir.',
+ fortes:['Foco em metas e resultados','Tomada de decisão rápida, mesmo sob pressão','Iniciativa e senso de urgência','Facilidade para assumir riscos e liderar mudanças'],
+ atencao:['Pode soar impaciente ou direto demais','Tende a passar por cima de detalhes','Pode centralizar decisões e ouvir pouco','Rotina e microgestão tendem a desmotivá-lo'],
+ ambiente:'Metas claras, autonomia, desafios constantes e espaço para decidir. Rende menos em ambientes lentos, muito hierárquicos ou repetitivos.',
+ comunicacao:'Direta e objetiva. Prefere ir ao ponto, com foco no que precisa ser feito e no resultado esperado.',
+ gestao:'Dê metas desafiadoras e liberdade sobre o “como”. Feedbacks curtos e objetivos, ligados a resultado. Combine limites claros de autoridade.',
+ funcoes:'Vendas, gestão comercial, liderança de projetos, abertura de mercados, posições com metas agressivas.'},
+I:{nome:'Comunicador',cor:'var(--i)',hex:'#f2a516',base:'Influência',
+ resumo:'Movido por pessoas e reconhecimento. Comunicativo, otimista e persuasivo, cria relacionamentos com facilidade e contagia o grupo.',
+ fortes:['Comunicação e persuasão','Construção rápida de relacionamentos','Entusiasmo que motiva a equipe','Criatividade e facilidade para gerar ideias'],
+ atencao:['Pode se dispersar e perder prazos','Tende a evitar tarefas detalhistas e solitárias','Pode prometer mais do que consegue entregar','Sensível à falta de reconhecimento'],
+ ambiente:'Contato com pessoas, variedade, clima leve e reconhecimento público. Rende menos isolado, em tarefas repetitivas ou muito controladas.',
+ comunicacao:'Expressiva e calorosa. Gosta de conversar, contar histórias e trocar ideias antes de chegar aos fatos.',
+ gestao:'Reconheça conquistas, inclusive em público. Ajude a organizar prioridades e prazos, com acompanhamentos frequentes e leves.',
+ funcoes:'Vendas consultivas, atendimento, marketing, relações públicas, treinamento, recrutamento, sucesso do cliente.'},
+S:{nome:'Planejador',cor:'var(--s)',hex:'#1f9d6b',base:'Estabilidade',
+ resumo:'Movido por segurança e harmonia. Calmo, paciente e leal, é constante nas entregas e um ótimo apoio para a equipe.',
+ fortes:['Constância e confiabilidade','Paciência e escuta ativa','Espírito de equipe e cooperação','Bom com processos e rotinas bem definidas'],
+ atencao:['Pode resistir a mudanças bruscas','Tende a evitar conflitos e a dizer “não”','Pode demorar a tomar decisões','Pode guardar insatisfações para si'],
+ ambiente:'Estável, previsível e colaborativo, com papéis claros e tempo para se adaptar às mudanças. Rende menos sob pressão constante e mudanças sem aviso.',
+ comunicacao:'Tranquila e cordial. Prefere conversas individuais, com tempo para pensar antes de responder.',
+ gestao:'Antecipe mudanças e explique o porquê. Dê segurança, rotina clara e abertura para ele expressar opiniões e desconfortos.',
+ funcoes:'Suporte, atendimento, administrativo, operações, RH, áreas de processo contínuo e funções de apoio à equipe.'},
+C:{nome:'Analista',cor:'var(--c)',hex:'#2f6fd6',base:'Conformidade',
+ resumo:'Movido por qualidade e precisão. Organizado, analítico e criterioso, segue padrões e gosta de fazer as coisas do jeito certo.',
+ fortes:['Atenção a detalhes e qualidade','Raciocínio lógico e análise de dados','Organização e método','Cumprimento de normas e procedimentos'],
+ atencao:['Pode ser perfeccionista e demorar para concluir','Tende a ser crítico consigo e com os outros','Pode travar diante de informações incompletas','Pode parecer distante ou reservado'],
+ ambiente:'Organizado, com padrões claros, informações completas e tempo para fazer bem feito. Rende menos sob improviso e pressão por velocidade sem critério.',
+ comunicacao:'Formal e baseada em fatos. Prefere dados, argumentos lógicos e comunicação por escrito.',
+ gestao:'Dê expectativas e critérios claros, prazos realistas e dados para decidir. Feedbacks específicos e fundamentados.',
+ funcoes:'Finanças, controladoria, qualidade, engenharia, tecnologia, jurídico, auditoria, análise de dados.'}};
+// Seções ampliadas do relatório (textos próprios, baseados na teoria DISC)
+const EXT={
+D:{lid:'Lidera pela ação e pela cobrança de resultados. Define metas claras, delega com rapidez e espera autonomia da equipe. Precisa cuidar para ouvir mais e reconhecer o esforço das pessoas, e não só o resultado.',
+ dec:'Decide rápido, com foco no objetivo. Aceita riscos calculados e prefere agir a perder oportunidades. Pode decidir antes de reunir todas as informações.',
+ rel:'Direto e franco. Valoriza quem entrega e é objetivo. Em conflitos, enfrenta a situação de frente, o que resolve rápido, mas pode soar duro.',
+ mot:['Desafios e metas ambiciosas','Autonomia e poder de decisão','Reconhecimento por resultados','Ritmo rápido e variedade']},
+I:{lid:'Lidera pela inspiração e pelo entusiasmo. Mobiliza a equipe, cria um clima positivo e dá visibilidade às conquistas. Precisa de apoio para acompanhar detalhes, prazos e processos.',
+ dec:'Decide com base na intuição e na opinião das pessoas envolvidas. É rápido para propor ideias novas, mas pode agir por impulso ou adiar decisões impopulares.',
+ rel:'Cria vínculos com facilidade e gosta de estar entre pessoas. Usa o bom humor e a conversa para resolver conflitos, mas pode evitar conversas difíceis.',
+ mot:['Reconhecimento e visibilidade','Contato com pessoas','Liberdade para se expressar','Ambiente leve e variado']},
+S:{lid:'Lidera pelo apoio e pela coerência. Constrói equipes estáveis, ouve as pessoas e oferece segurança. Precisa se esforçar para conduzir mudanças e cobrar desempenho quando necessário.',
+ dec:'Decide com calma, ouvindo as pessoas afetadas e preferindo o que já funciona. Evita riscos e mudanças bruscas; sob pressão por rapidez, pode adiar a decisão.',
+ rel:'Leal, paciente e prestativo. Mantém relações duradouras e é procurado para ouvir e ajudar. Evita conflitos e pode guardar desconfortos para não criar atrito.',
+ mot:['Estabilidade e segurança','Clima de cooperação','Rotina e papéis claros','Tempo para se adaptar a mudanças']},
+C:{lid:'Lidera pela organização e pela qualidade. Define processos, critérios e padrões claros e cobra que sejam seguidos. Precisa cuidar para não centralizar a revisão de tudo e para dar mais retorno pessoal à equipe.',
+ dec:'Decide com base em dados, fatos e análise cuidadosa. Compara alternativas e busca a opção mais correta. Pode demorar quando as informações estão incompletas.',
+ rel:'Reservado e cordial. Prefere relações mais formais e confia em quem demonstra competência. Em conflitos, usa argumentos lógicos e pode parecer distante.',
+ mot:['Qualidade e precisão','Regras e expectativas claras','Tempo para fazer bem feito','Especialização técnica']}};
+// Competências: combinação ponderada dos quatro perfis (critério próprio)
+const COMP=[
+ ['Orientação a resultado',{D:.7,C:.3}],['Tomada de decisão',{D:.8,I:.2}],['Proatividade',{D:.6,I:.4}],['Dinamismo',{D:.5,I:.5}],
+ ['Comunicação',{I:.9,D:.1}],['Persuasão',{I:.7,D:.3}],['Relacionamento interpessoal',{I:.6,S:.4}],['Empatia',{S:.6,I:.4}],
+ ['Capacidade de ouvir',{S:.8,C:.2}],['Trabalho em equipe',{S:.7,I:.3}],['Paciência e constância',{S:.8,C:.2}],['Planejamento',{C:.5,S:.5}],
+ ['Organização',{C:.7,S:.3}],['Atenção a detalhes',{C:.9,S:.1}],['Análise e raciocínio lógico',{C:.8,D:.2}],['Cumprimento de normas',{C:.7,S:.3}]];
+const QC={D:'var(--d)',I:'var(--i)',S:'var(--s)',C:'var(--c)'};
+function comps(p){return COMP.map(([n,w])=>{const v=Object.entries(w).reduce((t,[k,x])=>t+x*(+p[k]||0),0);const main=Object.entries(w).sort((a,b)=>b[1]-a[1])[0][0];return {n,v:Math.round(v),main}})}
+const MIX={
+DI:'Combina foco em resultado com carisma: tende a liderar pelo entusiasmo e a vender ideias com energia.',
+DS:'Combina firmeza com constância: busca resultado, mas valoriza a equipe e entregas consistentes.',
+DC:'Combina decisão com rigor: exigente, estratégico, orientado a resultados com qualidade.',
+ID:'Combina persuasão com iniciativa: comunicativo e competitivo, ótimo para abrir portas e negociar.',
+IS:'Combina simpatia com acolhimento: cria vínculos fortes e mantém um bom clima na equipe.',
+IC:'Combina comunicação com método: expressa ideias de forma clara e bem fundamentada.',
+SD:'Combina estabilidade com determinação: persistente, entrega o combinado e sustenta metas no longo prazo.',
+SI:'Combina paciência com cordialidade: excelente em atendimento, suporte e relações duradouras.',
+SC:'Combina constância com precisão: confiável, organizado, segue processos com cuidado.',
+CD:'Combina análise com assertividade: toma decisões fundamentadas e cobra padrões altos.',
+CI:'Combina rigor com diplomacia: detalhista, mas sabe explicar e convencer com argumentos.',
+CS:'Combina precisão com tranquilidade: metódico, cuidadoso e muito confiável em rotinas complexas.'};
+// 48 adjetivos, 12 de cada perfil (D, I, S, C); as duas etapas usam a mesma lista
+const W=[
+ ...['Decidido','Competitivo','Direto','Ousado','Determinado','Objetivo','Independente','Assertivo','Ambicioso','Corajoso','Impaciente','Autoritário'].map(w=>[w,0]),
+ ...['Comunicativo','Entusiasmado','Sociável','Persuasivo','Otimista','Expressivo','Inspirador','Extrovertido','Carismático','Espontâneo','Disperso','Exagerado'].map(w=>[w,1]),
+ ...['Paciente','Calmo','Leal','Prestativo','Tranquilo','Constante','Cooperativo','Compreensivo','Estável','Bom ouvinte','Acomodado','Indeciso'].map(w=>[w,2]),
+ ...['Cuidadoso','Preciso','Organizado','Detalhista','Criterioso','Analítico','Cauteloso','Disciplinado','Sistemático','Metódico','Perfeccionista','Inflexível'].map(w=>[w,3])];
+// Peso secundário: alguns adjetivos também somam meio ponto a um segundo perfil (0=D,1=I,2=S,3=C)
+const SEC={Competitivo:1,Direto:3,Ousado:1,Objetivo:3,Ambicioso:1,
+ 'Sociável':2,Persuasivo:0,Inspirador:0,
+ Prestativo:1,Constante:3,Cooperativo:1,Compreensivo:1,'Estável':3,Indeciso:3,
+ Cuidadoso:2,Organizado:2,Cauteloso:2,Disciplinado:2,'Metódico':2,'Inflexível':0};
+const PESO2=0.5;
+const MINSEL=7,MAXSEL=20;
+const shuf=()=>{const a=W.map((_,i)=>i);for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const ord=[shuf(),shuf()];
+
+// >>> COLE AQUI o link do seu Apps Script (termina em /exec) <<<
+const API_URL='https://script.google.com/macros/s/AKfycbw556fPrDel_uZfdPbvTQ-3qj--Oj1iqzLufbgswjcscqKAK5BcXlfyLytH_T8YXHxHww/exec';
+const QS=new URLSearchParams(location.search);
+const CHAVE=QS.get('painel')||'',MODO=CHAVE?'painel':'teste';
+const apiOk=()=>/^https:\/\/script\.google\.com\//.test(API_URL);
+let cand={},ans=[[],[]],qi=0,last=null,all=[];
+const show=v=>{for(const x of ['vStart','vQuiz','vResult','vPanel'])$(x).hidden=x!==v;window.scrollTo(0,0)};
+
+$('fStart').addEventListener('submit',e=>{e.preventDefault();
+ const n=$('iNome').value.trim(),m=$('iEmail').value.trim(),v=$('iVaga').value.trim();
+ if(!n||!v||!$('iOk').checked||!/^\S+@\S+\.\S+$/.test(m)){$('eStart').hidden=false;return}
+ $('eStart').hidden=true;cand={nome:n,email:m,vaga:v};ans=[[],[]];qi=0;drawQ();show('vQuiz')});
+
+function drawQ(){
+ const sel=ans[qi];
+ $('qPart').textContent=qi?'Etapa 2 de 2 · Como os outros veem você':'Etapa 1 de 2 · Como você é';$('qPart').classList.toggle('p2',qi===1);
+ $('qAsk').innerHTML=qi?'Agora, marque os adjetivos que descrevem <mark>como as outras pessoas veem você</mark>.<small>Pense em colegas, líderes e pessoas com quem você convive.</small>'
+  :'Marque os adjetivos que descrevem <mark>como você é</mark>.<small>Como você realmente é, e não como gostaria de ser.</small>';
+ $('qOpts').innerHTML=ord[qi].map(i=>`<button class="adj${sel.includes(i)?' sel':''}" data-i="${i}" aria-pressed="${sel.includes(i)}">${esc(W[i][0])}</button>`).join('');
+ $('bBack').style.visibility=qi?'visible':'hidden';
+ hint();
+}
+function hint(w){const n=ans[qi].length,h=$('qHint');h.classList.toggle('warn',!!w);
+ h.innerHTML=w?`Máximo de <b>${MAXSEL}</b> adjetivos atingido. Desmarque um para trocar.`:`<b>${n}/${MAXSEL}</b> adjetivos marcados`+(n<MINSEL?` · faltam ${MINSEL-n} para o mínimo`:'');
+ $('bNext').disabled=n<MINSEL;$('bNext').textContent=qi?'Finalizar':'Próximo passo'}
+$('qOpts').addEventListener('click',e=>{const b=e.target.closest('.adj');if(!b)return;const i=+b.dataset.i,sel=ans[qi],at=sel.indexOf(i);
+ if(at>=0)sel.splice(at,1);else if(sel.length>=MAXSEL){hint(true);return}else sel.push(i);
+ b.classList.toggle('sel',sel.includes(i));b.setAttribute('aria-pressed',sel.includes(i));hint()});
+$('bNext').addEventListener('click',()=>{if(ans[qi].length<MINSEL)return;if(qi===0){qi=1;drawQ();window.scrollTo(0,0)}else finish()});
+$('bBack').addEventListener('click',()=>{if(qi>0){qi=0;drawQ();window.scrollTo(0,0)}});
+
+function count(a){const c={D:0,I:0,S:0,C:0};a.forEach(([k,w])=>c[K[k]]+=w);const t=a.reduce((s,x)=>s+x[1],0)||1,p={};
+ // porcentagens que somam exatamente 100 (maiores restos)
+ const raw=K.map(k=>c[k]/t*100);K.forEach((k,i)=>p[k]=Math.floor(raw[i]));let left=100-K.reduce((s,k)=>s+p[k],0);
+ K.map((k,i)=>[k,raw[i]-Math.floor(raw[i])]).sort((x,y)=>y[1]-x[1]).forEach(([k])=>{if(left>0&&c[k]){p[k]++;left--}});
+ const r=[...K].sort((x,y)=>p[y]-p[x]||K.indexOf(x)-K.indexOf(y));return{p,pri:r[0],sec:r[1]}}
+const facs=sel=>sel.flatMap(i=>{const [w,k]=W[i];return SEC[w]!==undefined?[[k,1],[SEC[w],PESO2]]:[[k,1]]});
+function score(a){const n=count(facs(a[0])),o=count(facs(a[1]));
+ const adapt=Math.round(K.reduce((t,k)=>t+Math.abs(n.p[k]-o.p[k]),0)/2);
+ return{p:n.p,pri:n.pri,sec:n.sec,p2:o.p,pri2:o.pri,adapt}}
+function adaptTxt(v){return v<=20?'Baixa adaptação: a forma como você se vê é bem parecida com a forma como acha que os outros o veem. Indica naturalidade e coerência no dia a dia de trabalho.':v<=40?'Adaptação moderada: você ajusta parte do seu jeito ao que acredita que o ambiente espera. É comum e saudável.':'Adaptação alta: há bastante diferença entre como você se vê e como acha que é visto. Pode indicar esforço para corresponder a expectativas, o que tende a gerar desgaste com o tempo. Vale conversar sobre isso na entrevista.'}
+function gapTxt(r){const d=K.map(k=>[k,r.p2[k]-r.p[k]]).sort((a,b)=>b[1]-a[1]);const out=[];
+ if(d[0][1]>=20)out.push(`Você acredita que os outros o veem mais como <b>${F[d[0][0]].nome}</b> do que você se vê.`);
+ if(d[3][1]<=-20)out.push(`Por outro lado, acha que seu lado <b>${F[d[3][0]].nome}</b> aparece menos para os outros do que para você.`);
+ return out.join(' ')}
+
+// Faixas em relação à média de 25% (quatro perfis)
+function band(v){return v<12?'Muito baixo':v<20?'Baixo':v<30?'Normal':v<40?'Alto':'Muito alto'}
+function intensity(p,k){return band(p[k]).toLowerCase()}
+
+function report(r){
+ const P=F[r.pri],S=F[r.sec],equil=r.p[r.pri]-r.p[r.sec]<=5;
+ const date=r.data?new Date(r.data).toLocaleString('pt-BR',{dateStyle:'short',timeStyle:'short'}):'';
+ return `<div class="hero" style="background:var(--pri);border-left:12px solid ${P.hex}"><small>${esc(r.nome)} · ${esc(r.vaga)}${date?' · '+esc(date):''}</small>
+  <h1>Perfil ${P.nome}${equil?' e '+S.nome:''}</h1><p>${P.resumo}</p></div>
+ ${r.p2?'<p class="leg"><span><i></i>Como se vê</span><span><i style="opacity:.7"></i>Como acha que é visto</span></p>':''}
+ <div class="bars">${K.map(k=>`<div class="bar"><span>${F[k].nome}<small class="bd">${band(r.p[k])}</small></span><span class="t2"><span class="t"><i style="width:${r.p[k]}%;background:${F[k].cor}"></i></span>${r.p2?`<span class="t"><i style="width:${r.p2[k]}%;background:${F[k].cor}"></i></span>`:''}</span><span>${r.p[k]}%${r.p2?' · '+r.p2[k]+'%':''}</span></div>`).join('')}</div>
+ ${r.p2&&F[r.pri2]?`<section class="sec"><h3>Como se vê × como acha que é visto</h3><p>Na visão dos outros, o perfil que mais aparece é <b>${F[r.pri2].nome}</b>. ${gapTxt(r)}</p><div class="gauge"><i style="width:${Math.min(100,+r.adapt||0)}%"></i></div><p><b>Índice de adaptação: ${+r.adapt||0}%.</b> ${adaptTxt(+r.adapt||0)}</p></section>`:''}
+ <section class="sec"><h3>Como esse perfil se combina</h3><p>Fator predominante <b>${P.nome}</b> (${P.base}, ${intensity(r.p,r.pri)}), com apoio de <b>${S.nome}</b> (${S.base}). ${MIX[r.pri+r.sec]}</p></section>
+ <section class="sec two"><div><h3>Pontos fortes</h3><ul>${P.fortes.map(x=>`<li>${x}</li>`).join('')}</ul></div>
+  <div><h3>Pontos de atenção</h3><ul>${P.atencao.map(x=>`<li>${x}</li>`).join('')}</ul></div></section>
+ <section class="sec pb"><h3>Competências</h3><p class="mut" style="font-size:14px">Calculadas a partir de como a pessoa se vê. Cada competência combina os perfis que mais se relacionam com ela.</p>
+  <div class="comps">${comps(r.p).map(c=>`<div class="cp"><span>${c.n}</span><span class="t"><i style="width:${Math.min(100,c.v*2)}%;background:${QC[c.main]}"></i></span><b>${band(c.v)}</b></div>`).join('')}</div></section>
+ <section class="sec"><h3>Estilo de liderança</h3><p>${EXT[r.pri].lid}</p><p class="mut" style="margin-top:6px">Com o apoio de ${S.nome}: ${EXT[r.sec].lid.split('. ')[0].toLowerCase()}.</p></section>
+ <section class="sec"><h3>Tomada de decisão</h3><p>${EXT[r.pri].dec}</p></section>
+ <section class="sec"><h3>Estilo de comunicação</h3><p>${P.comunicacao}</p></section>
+ <section class="sec"><h3>Relacionamentos</h3><p>${EXT[r.pri].rel}</p></section>
+ <section class="sec two"><div><h3>Fatores motivacionais</h3><ul>${EXT[r.pri].mot.map(x=>`<li>${x}</li>`).join('')}${EXT[r.sec].mot.slice(0,2).map(x=>`<li>${x}</li>`).join('')}</ul></div>
+  <div><h3>Ambiente em que rende mais</h3><p>${P.ambiente}</p></div></section>
+ <section class="sec"><h3>Como gerenciar essa pessoa</h3><p>${P.gestao}</p></section>
+ <section class="sec"><h3>Funções em que tende a se destacar</h3><p>${P.funcoes}</p></section>
+ <p class="note">Este resultado descreve tendências de comportamento, com base nas respostas da própria pessoa. Ele não mede competência técnica nem inteligência, e deve ser usado junto com entrevista e outras avaliações, nunca como critério único de decisão.</p>`;
+}
+function plain(r){const P=F[r.pri],S=F[r.sec];
+ return `Perfil comportamental: ${r.nome} (${r.email})\nVaga: ${r.vaga}\nPerfil predominante: ${P.nome} (${P.base}), apoio de ${S.nome}\n`+'Como se vê: '+K.map(k=>`${F[k].nome} ${r.p[k]}%`).join(' | ')+(r.p2?'\nComo acha que é visto: '+K.map(k=>`${F[k].nome} ${r.p2[k]}%`).join(' | ')+`\nÍndice de adaptação: ${r.adapt}%`:'')+`\n\n${P.resumo} ${MIX[r.pri+r.sec]}`}
+
+function finish(){
+ const s=score(ans);last={...cand,...s,respostas:ans.map(sel=>sel.map(i=>W[i][0]).join(', ')),data:new Date().toISOString()};
+ $('rBody').innerHTML=report(last);show('vResult');
+ const fail=()=>{$('rSave').textContent='Não foi possível enviar seu resultado. Use “Copiar resultado” e envie ao recrutador.'};
+ if(!apiOk()){fail();return}
+ $('rSave').textContent='Enviando seu resultado…';
+ const dados={nome:last.nome,email:last.email,vaga:last.vaga,pri:last.pri,sec:last.sec,p:last.p,pri2:last.pri2,p2:last.p2,adapt:last.adapt,respostas:'Como é: '+last.respostas[0]+' | Como é visto: '+last.respostas[1],resumo:plain(last)};
+ // text/plain evita a verificação prévia de CORS, que o Apps Script não aceita
+ fetch(API_URL,{method:'POST',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify({acao:'salvar',dados})})
+  .then(r=>r.json()).then(j=>{if(j&&j.ok)$('rSave').textContent='Pronto! Seu resultado foi enviado ao recrutador.';else fail()}).catch(fail);
+}
+$('bCopy').addEventListener('click',async()=>{try{await navigator.clipboard.writeText(plain(last));$('bCopy').textContent='Copiado!'}catch(e){$('bCopy').textContent='Não foi possível copiar'}setTimeout(()=>$('bCopy').textContent='Copiar resultado',2000)});
+$('bNew').addEventListener('click',()=>{$('fStart').reset();show('vStart')});
+
+// Painel do recrutador: abre só pelo link com a chave secreta (?painel=CHAVE)
+function loadPanel(){
+ $('pMsg').textContent='Carregando…';
+ fetch(API_URL+'?acao=listar&chave='+encodeURIComponent(CHAVE)).then(r=>r.json()).then(j=>{
+  if(!j||!j.ok){$('pMsg').textContent=j&&j.erro==='acesso'?'Chave do painel inválida. Confira o link.':'Não foi possível carregar os resultados. Tente “Atualizar”.';return}
+  all=(j.dados||[]).filter(r=>r&&r.p&&F[r.pri]).sort((a,b)=>String(b.data).localeCompare(String(a.data)));drawRows()})
+  .catch(()=>{$('pMsg').textContent='Não foi possível carregar os resultados. Tente “Atualizar”.'});
+}
+function drawRows(){const q=$('pSearch').value.trim().toLowerCase();
+ const rs=all.filter(r=>!q||(r.nome+' '+r.vaga).toLowerCase().includes(q));
+ $('pMsg').textContent=all.length?`${rs.length} de ${all.length} candidato${all.length>1?'s':''}`:'Nenhum candidato respondeu ainda. Envie aos candidatos o link do teste (sem a parte ?painel=…).';
+ $('pRows').innerHTML=rs.map(r=>{const P=F[r.pri]||F.D;const d=r.data?new Date(r.data).toLocaleDateString('pt-BR'):'';
+  return `<button class="row" data-id="${esc(r.id)}"><span><b>${esc(r.nome)}</b><br><span class="mut">${esc(r.vaga)} · ${esc(d)}</span></span>
+  <span class="chip" style="background:${P.hex}">${P.nome}</span>
+  <span class="mini">${K.map(k=>`<i style="width:${+r.p[k]||0}%;background:${F[k].cor}"></i>`).join('')}</span></button>`}).join('')}
+$('pSearch').addEventListener('input',drawRows);$('bReload').addEventListener('click',loadPanel);
+$('pRows').addEventListener('click',e=>{const b=e.target.closest('.row');if(!b)return;const r=all.find(x=>x.id===b.dataset.id);if(!r)return;
+ $('pBody').innerHTML=report(r);$('pList').hidden=true;$('pDetail').hidden=false;window.scrollTo(0,0)});
+$('bBackList').addEventListener('click',()=>{$('pList').hidden=false;$('pDetail').hidden=true});
+$('bBackList2').addEventListener('click',()=>$('bBackList').click());
+const doPrint=()=>{try{window.print()}catch(e){}};
+$('bPrint').addEventListener('click',doPrint);$('bPrint2').addEventListener('click',doPrint);
+$('bPrint').hidden=false;
+
+if(MODO==='painel'&&apiOk()){show('vPanel');loadPanel()}
+}
+</script>
+</body>
+</html>
